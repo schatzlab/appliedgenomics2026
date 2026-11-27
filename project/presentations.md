@@ -26,7 +26,7 @@ Presentations will be a total of 10 minutes: 8 minutes for the presentation, fol
 | 4    | 12/9 | 3:30  | The Biocompute Team | Gabrielle DeCuir, Vrinda Sehgal    | Mining the Human Genome for Gene-Regulatory Parts to Control Neural Biocomputing Substrates            |
 | 5    | 12/9 | 3:40  | miRNA Finders       | Katrina Wang, Megan Weng           | Effects of Genetic Variation on the Prediction of Human miRNA Target Sites                             |
 | 6    | 12/9 | 3:50  | The Fusion Factors  | Jan Matthias, Shubhangi Kumar      | Comparing Multimodal Data Fusion Methods for Protein Abundance Prediction                              |
-| 7    | 12/9 | 3:00  | Cancer cell state   | Aswanth Mahalingam                 | Copy-number dosage and transcriptional cell states in non-small-cell lung cancer                       |
+| 7    | 12/9 | 4:00  | Cancer cell state   | Aswanth Mahalingam                 | Copy-number dosage and transcriptional cell states in non-small-cell lung cancer                       |
 
 
 ## Recommended outline for your talk (30 seconds to 1 minute per slide):

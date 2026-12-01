@@ -7,7 +7,7 @@ Presentations will be a total of 10 minutes: 8 minutes for the presentation, fol
 | Slot | Date | Start | Team                | Students                           | Title                                                                                                  |
 | ---- | ---- | ----- | ------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | 1    | 12/2 | 3:00  | STumped grad        | Justin Yu                          | Immune niches and spread at the glioblastoma infiltration zone                                         |
-| 2    | 12/2 | 3:10  | Metagenomics Reference Analysis | Juan Hidrowoh    | The Effects of Reference Database Completeness and Evolutionary Relatedness on Metagenomic Classification Accuracy                                      |
+| 2    | 12/2 | 3:10  | Metagenomics Reference Analysis | Juan Hidrowoh          | The Effects of Reference Database Completeness and Evolutionary Relatedness on Metagenomic Classification Accuracy                                      |
 | 3    | 12/2 | 3:20  | Team Leo            | Leo Qi                             | Do pretrained cell embeddings improve cross-study skin cell annotation?                                |
 | 4    | 12/2 | 3:30  | Team H3N2           | Zheyang Chen, Chengweiran Liu      | Sequence-Guided Selection of Representative H3N2 Influenza Strains for Neutralization Titer Prediction |
 | 5    | 12/2 | 3:40  | Zero-Shot Glia      | Mayling Chen, John-Paul Akinbami   | Investigating single-cell foundation models on glioblastoma                                            |
